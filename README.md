@@ -22,6 +22,7 @@ A simple decentralized Ethereum betting application built for educational purpos
 ## Technologies
 
 CasinoCoin is build using the following technologies:
+https://debank.com/profile/0x55D00b99d86663C1dfd214073774a4Df368D14d5
 
 | **Tech** | **Description** |
 |----------|-------|
